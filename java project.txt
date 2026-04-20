@@ -1,0 +1,25 @@
+import java.util.Scanner;
+public class Main {
+ public static void main(String[] args) {
+ Scanner sc = new Scanner(System.in);
+ double goal, savings;
+ System.out.println("=== Savings Goal Tracker ===");
+ System.out.print("Enter your savings goal: ");
+ goal = sc.nextDouble
+ System.out.print("Enter your current savings: ");
+ savings = sc.nextDouble();
+ double remaining = goal - savings;
+ double percentage = (savings / goal) * 100;
+ System.out.println("\n--- Progress Report ---");
+ System.out.println("Savings Goal: " + goal);
+ System.out.println("Current Savings: " + savings);
+ System.out.println("Remaining Amount: " + remaining);
+ System.out.println("Progress: " + percentage + "%");
+if (savings >= goal) {
+System.out.println("Congratulations! Goal achieved");
+ } else {
+ System.out.println("Keep saving! You're on track");
+ }
+ sc.close();
+ }
+}
